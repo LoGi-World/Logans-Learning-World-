@@ -1,0 +1,433 @@
+{
+  "schema_version": 1,
+  "release": "2026-12-05-r2",
+  "collection": "Logan's Packs & Pathways",
+  "pathways": [
+    {
+      "id": "ai-lab",
+      "title": "AI Lab: From Curious to Creator",
+      "access": "membership",
+      "mission_count": 20
+    },
+    {
+      "id": "cloud-security",
+      "title": "Cloud Gallery Lab",
+      "access": "membership",
+      "mission_count": 8
+    },
+    {
+      "id": "incident-response",
+      "title": "Incident Desk",
+      "access": "membership",
+      "mission_count": 8
+    },
+    {
+      "id": "network-security",
+      "title": "Network Crew",
+      "access": "membership",
+      "mission_count": 8
+    },
+    {
+      "id": "privacy-compliance",
+      "title": "Privacy & Compliance Lab",
+      "access": "membership",
+      "mission_count": 8
+    },
+    {
+      "id": "risk-governance",
+      "title": "Risk Desk",
+      "access": "membership",
+      "mission_count": 8
+    },
+    {
+      "id": "security-review",
+      "title": "Security Review Lab",
+      "access": "membership",
+      "mission_count": 8
+    },
+    {
+      "id": "system-admin",
+      "title": "System Support Lab",
+      "access": "membership",
+      "mission_count": 8
+    },
+    {
+      "id": "astronomy",
+      "title": "Astronomy Lab: The Skywatch Challenge",
+      "access": "membership",
+      "mission_count": 8
+    },
+    {
+      "id": "marine-science",
+      "title": "Bay Explorers",
+      "access": "membership",
+      "mission_count": 8
+    },
+    {
+      "id": "chemistry",
+      "title": "Chemistry Lab: The Fizz Mystery",
+      "access": "membership",
+      "mission_count": 8
+    },
+    {
+      "id": "marine-biologist",
+      "title": "Crab Count Lab",
+      "access": "membership",
+      "mission_count": 8
+    },
+    {
+      "id": "earth-science",
+      "title": "Earth Science Lab: The Muddy Creek Mystery",
+      "access": "membership",
+      "mission_count": 8
+    },
+    {
+      "id": "life-science",
+      "title": "Life Science Lab",
+      "access": "membership",
+      "mission_count": 8
+    },
+    {
+      "id": "physical-science",
+      "title": "Matter & Motion Lab",
+      "access": "membership",
+      "mission_count": 8
+    },
+    {
+      "id": "nature-science-lab",
+      "title": "Nature Science Lab",
+      "access": "membership",
+      "mission_count": 8
+    },
+    {
+      "id": "oceanographer",
+      "title": "Ocean Expedition Lab",
+      "access": "membership",
+      "mission_count": 8
+    },
+    {
+      "id": "physics",
+      "title": "Physics Lab: The Timekeeper Challenge",
+      "access": "membership",
+      "mission_count": 8
+    },
+    {
+      "id": "bridge-builders",
+      "title": "Bridge Builders",
+      "access": "membership",
+      "mission_count": 3
+    },
+    {
+      "id": "construction-mgmt",
+      "title": "Build Site Lab",
+      "access": "membership",
+      "mission_count": 8
+    },
+    {
+      "id": "circuit-city",
+      "title": "Circuit City",
+      "access": "membership",
+      "mission_count": 3
+    },
+    {
+      "id": "city-that-stays-dry",
+      "title": "City That Stays Dry",
+      "access": "membership",
+      "mission_count": 3
+    },
+    {
+      "id": "city-water-works",
+      "title": "City Water Works",
+      "access": "membership",
+      "mission_count": 3
+    },
+    {
+      "id": "clean-water-crew",
+      "title": "Clean Water Crew",
+      "access": "membership",
+      "mission_count": 3
+    },
+    {
+      "id": "hvac",
+      "title": "Climate Crew",
+      "access": "membership",
+      "mission_count": 5
+    },
+    {
+      "id": "design-for-everyone",
+      "title": "Design for Everyone",
+      "access": "membership",
+      "mission_count": 3
+    },
+    {
+      "id": "electricity-reactors",
+      "title": "Electricity & Reactors: The Grid Lab",
+      "access": "membership",
+      "mission_count": 8
+    },
+    {
+      "id": "factory-fixers",
+      "title": "Factory Fixers",
+      "access": "membership",
+      "mission_count": 3
+    },
+    {
+      "id": "flight-lab",
+      "title": "Flight Lab",
+      "access": "membership",
+      "mission_count": 3
+    },
+    {
+      "id": "ocean-engineer",
+      "title": "Float Works",
+      "access": "membership",
+      "mission_count": 8
+    },
+    {
+      "id": "fuel-waste",
+      "title": "Fuel Cycle & Waste: The Stewardship Lab",
+      "access": "membership",
+      "mission_count": 8
+    },
+    {
+      "id": "harbor-engineers",
+      "title": "Harbor Engineers",
+      "access": "membership",
+      "mission_count": 3
+    },
+    {
+      "id": "health-physics",
+      "title": "Health Physics & Safety: The Visitor Route",
+      "access": "membership",
+      "mission_count": 8
+    },
+    {
+      "id": "message-makers",
+      "title": "Message Makers",
+      "access": "membership",
+      "mission_count": 4
+    },
+    {
+      "id": "motion-makers",
+      "title": "Motion Makers",
+      "access": "membership",
+      "mission_count": 3
+    },
+    {
+      "id": "nuclear-energy",
+      "title": "Nuclear Energy Lab: The Exhibit Review",
+      "access": "membership",
+      "mission_count": 8
+    },
+    {
+      "id": "robot-rescue",
+      "title": "Robot Rescue",
+      "access": "membership",
+      "mission_count": 3
+    },
+    {
+      "id": "signal-quest",
+      "title": "Signal Quest",
+      "access": "membership",
+      "mission_count": 4
+    },
+    {
+      "id": "sun-powered-school",
+      "title": "Sun-Powered School",
+      "access": "membership",
+      "mission_count": 3
+    },
+    {
+      "id": "geo-gis",
+      "title": "Atlas Lab",
+      "access": "membership",
+      "mission_count": 8
+    },
+    {
+      "id": "urban-planning",
+      "title": "City & Region Lab",
+      "access": "membership",
+      "mission_count": 8
+    },
+    {
+      "id": "public-policy",
+      "title": "City Service Lab",
+      "access": "membership",
+      "mission_count": 8
+    },
+    {
+      "id": "business-law",
+      "title": "Deal Makers",
+      "access": "membership",
+      "mission_count": 8
+    },
+    {
+      "id": "marine-policy",
+      "title": "Harbor Rules Lab",
+      "access": "membership",
+      "mission_count": 8
+    },
+    {
+      "id": "judges",
+      "title": "Judges Lab",
+      "access": "membership",
+      "mission_count": 8
+    },
+    {
+      "id": "lawyer",
+      "title": "Lawyer Lab",
+      "access": "membership",
+      "mission_count": 8
+    },
+    {
+      "id": "gis-infra",
+      "title": "Map Works",
+      "access": "membership",
+      "mission_count": 8
+    },
+    {
+      "id": "demography",
+      "title": "Population Lab",
+      "access": "membership",
+      "mission_count": 8
+    },
+    {
+      "id": "environmental-consultant",
+      "title": "Rain Route Consulting",
+      "access": "membership",
+      "mission_count": 8
+    },
+    {
+      "id": "business-management",
+      "title": "Bright Desk Kit Company",
+      "access": "membership",
+      "mission_count": 8
+    },
+    {
+      "id": "clinic",
+      "title": "Clinic Crew",
+      "access": "membership",
+      "mission_count": 8
+    },
+    {
+      "id": "connected-care",
+      "title": "Connected Care",
+      "access": "membership",
+      "mission_count": 8
+    },
+    {
+      "id": "health-data",
+      "title": "Health Data Detectives",
+      "access": "membership",
+      "mission_count": 8
+    },
+    {
+      "id": "public-health",
+      "title": "Healthy Blocks",
+      "access": "membership",
+      "mission_count": 8
+    },
+    {
+      "id": "sales-lab",
+      "title": "Sales Lab",
+      "access": "membership",
+      "mission_count": 12
+    },
+    {
+      "id": "accounting-finance",
+      "title": "School Store Ledger",
+      "access": "membership",
+      "mission_count": 8
+    },
+    {
+      "id": "marketing-sales",
+      "title": "The Bookmark Campaign",
+      "access": "membership",
+      "mission_count": 8
+    },
+    {
+      "id": "business-law-ethics",
+      "title": "The Fair Fix Case",
+      "access": "membership",
+      "mission_count": 8
+    },
+    {
+      "id": "management-leadership",
+      "title": "The Team Huddle",
+      "access": "membership",
+      "mission_count": 8
+    },
+    {
+      "id": "operations-supply-chain",
+      "title": "The Twelve-Envelope Order",
+      "access": "membership",
+      "mission_count": 8
+    },
+    {
+      "id": "global-economy",
+      "title": "Trade Routes",
+      "access": "membership",
+      "mission_count": 8
+    },
+    {
+      "id": "build-test",
+      "title": "Build & Test",
+      "access": "membership",
+      "mission_count": 3
+    },
+    {
+      "id": "logic",
+      "title": "Clue Lab",
+      "access": "membership",
+      "mission_count": 8
+    },
+    {
+      "id": "social-science",
+      "title": "Community Detectives",
+      "access": "membership",
+      "mission_count": 8
+    },
+    {
+      "id": "ethics",
+      "title": "Everyday Ethics",
+      "access": "membership",
+      "mission_count": 8
+    },
+    {
+      "id": "follow-evidence",
+      "title": "Follow the Evidence",
+      "access": "membership",
+      "mission_count": 3
+    },
+    {
+      "id": "epistemology",
+      "title": "How Do We Know?",
+      "access": "membership",
+      "mission_count": 8
+    },
+    {
+      "id": "communications",
+      "title": "Message Desk",
+      "access": "membership",
+      "mission_count": 8
+    },
+    {
+      "id": "humanities",
+      "title": "The Corner Room",
+      "access": "membership",
+      "mission_count": 8
+    },
+    {
+      "id": "philosophy",
+      "title": "Think It Through",
+      "access": "membership",
+      "mission_count": 8
+    },
+    {
+      "id": "think-practice",
+      "title": "Think, Practice & Improve",
+      "access": "membership",
+      "mission_count": 2
+    }
+  ]
+}
